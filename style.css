@@ -94,3 +94,58 @@ p {
 .contact-button:hover {
 	background-color: #0369a1;
 }
+
+/* HK5 STUDIOS LOGO */
+.brand img {
+	width: 260px;
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+header nav {
+	display: flex;
+	gap: 20px;
+}
+
+header nav a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+header nav a:hover {
+	color: #00aaff;
+}
+
+/* HEADER LAYOUT */
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+header nav {
+	margin-left: auto;
+}
+
+/* MOBILE HEADER */
+@media (max-width: 600px) {
+	header {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	header nav {
+		margin-left: 0;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.brand img {
+		width: 220px;
+	}
+}
