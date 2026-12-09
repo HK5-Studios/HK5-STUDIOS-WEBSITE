@@ -73,18 +73,37 @@
 	</section>
 
 	<section id="contact">
-		<h2>Contact Us</h2>
+		<h2>Contact HK5 Studios</h2>
 
-		<p>
-			Have a project in mind?
-			Let's build something useful.
-		</p>
+<p>Tell us about your project. Let's build something useful together.</p>
 
-		<a href="mailto: hk5digitalstudios@gmail.com" class="contact-button">
-			Email HK5 Studios
-		</a>
+		<form action="mailto: hk5digitalstudios@gmail.com"
+			method="post"
+			enctype="text/plain">
 
-		<p>Location: Tanzania</p>
+			<label for="name">Full name</label>
+			<input type="text" id="name" name="Name"
+				placeholder="Enter your full name" required>
+
+			<label for="email">Email Address</label>
+			<input type="email" id="email" name="Email"
+				placeholder="Enter your email" required>
+
+			<label for="service">Service Required</label>
+			<select id="service" name="Service" required>
+				<option value="">Choose a service</option>
+				<option value="Web Development">Web Development</option>
+				<option value="Digital products">Digital products</option>
+				<option value="Software Solutions">Software Solutions</option>
+				<option value="Other">Other</option>
+			</select>
+
+			<label for="message">Project Description</label>
+			<textarea id="message" name="Project Description"
+				placeholder="Describe what you need..."
+				rows="5" required></textarea>
+			<button type="sebmit">Send Inquiry</button>
+		</form>
 	</section>
 
 	<footer>
