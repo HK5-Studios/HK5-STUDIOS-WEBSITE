@@ -149,3 +149,53 @@ header nav {
 		width: 220px;
 	}
 }
+
+/* HK5 CUSTOMER INQUIRY FORM */
+
+#contact form {
+	max-width: 600px;
+	margin: 30px auto;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+#contact label {
+	color: white;
+	font-weight: bold;
+}
+
+#contact input,
+#contact select,
+#contact textarea {
+	width: 100%;
+	padding: 14px;
+	border: 1px solid #444;
+	border-radius: 6px;
+	background: #101a2b;
+	color: white;
+	font-size: 15px;
+	box-sizing: border-box;
+}
+
+#contact input: focus,
+#contact select:focus,
+#contact textarea:focus, {
+	outline: none;
+	border-color: #168cff;
+}
+
+#contact button {
+	padding: 14px;
+	background: #168cff;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+#contact button:hover {
+	background: #0066cc;
+}
