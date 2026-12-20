@@ -9,6 +9,7 @@
 	<meta name="description" content="HK5 Studios builds professional websites, digital products and practical software solutions.">
 
 	<link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
@@ -99,7 +100,8 @@
 			</select>
 
 			<label for="message">Project Description</label>
-			<textarea id="message" name="Project Description"
+			<textarea id="message" oninput="hiddenPic()"
+				name="Project Description"
 				placeholder="Describe what you need..."
 				rows="5" required></textarea>
 			<button type="sebmit">Send Inquiry</button>
@@ -109,6 +111,8 @@
 	<footer>
 		<p>© 2026 HK5 Studios</p>
 	</footer>
+
+	<script src = "script.js"></script>
 
 </body>
 </html>
